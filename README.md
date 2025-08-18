@@ -1,6 +1,6 @@
 # 🦁 Zooz 🐼
-
-**A zoo discovery app for the traveling animal lover**
+[zooz.surge.sh](https://zooz.surge.sh)<br>
+## A zoo discovery app for the traveling animal lover
 
 A modern, responsive React application that helps you discover zoos and wildlife attractions in any location. Built with clean design principles and intuitive user experience.
 
@@ -115,3 +115,4 @@ This app uses the Yelp Fusion API to fetch zoo and wildlife attraction data. The
 <br><br>
 
 <p>Made with ❤️ for my Elsie who loves animals.</p>
+
