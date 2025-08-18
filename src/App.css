@@ -124,6 +124,22 @@ button:hover {
   padding-bottom: 1.5rem;
 }
 
+#address-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: all 0.2s ease;
+}
+
+#address-link:hover {
+  color: #519ea8;
+  cursor: pointer;
+}
+
+#address-link:hover #address {
+  color: #519ea8;
+}
+
 @media (max-width: 768px) {
   .App {
     padding: 1rem;
