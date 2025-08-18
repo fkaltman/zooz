@@ -1,6 +1,5 @@
 import React from "react";
 import "./App.css";
-import Notes from "./img/notes.png";
 import { findZoos } from "./services/api";
 import Search from "./components/Search";
 import ZooCards from "./components/ZooCards";
@@ -26,7 +25,15 @@ class App extends React.Component {
   render() {
     return (
       <div className="App">
-        <h1>🦁 Search for Zoos 🐼</h1>
+        <h1>
+          <span role="img" aria-label="lion">
+            🦁
+          </span>{" "}
+          Search for Zoos{" "}
+          <span role="img" aria-label="panda">
+            🐼
+          </span>
+        </h1>
         <Search handleSearch={this.handleSearch} />
         <ZooCards zoos={this.state.zoos} />
       </div>
